@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/scripts/
+/scripts/*
+!/scripts/prepare_process.py
+!/scripts/process_models.py
+!/scripts/contrast.py
+!/scripts/diagnostics.py
+!/scripts/external_denmark.py
+!/scripts/external_comparisons.py
+!/scripts/frozen_scores.py
+!/scripts/verify.py
+!/scripts/ecology_partition.py
+!/scripts/fate_reference.py
+!/scripts/figure_evidence.py
